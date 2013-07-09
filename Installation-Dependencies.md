@@ -6,4 +6,4 @@ Externals -
 
 Abstracções - 
 
-Librarias - 
+Bibliotecas - 
