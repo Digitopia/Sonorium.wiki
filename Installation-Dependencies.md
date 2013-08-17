@@ -1,9 +1,10 @@
-Dependências para instalação da aplicação **"sonorium"**
+Dependências para instalação da aplicação SONORIUM: 
 
+**jit.openni**
+    https://github.com/diablodale/jit.openni/wiki
 
-Externals - 
+**cv.jit** (cv.jit.blobs.bounds.draw, cv.jit.blobs.bounds, cv.jit.label)
+    http://jmpelletier.com/cvjit/
 
-
-Abstracções - 
-
-Bibliotecas - 
+**Open Instruments** (o.f2i)
+    https://github.com/p1nh0/OpenInstruments
