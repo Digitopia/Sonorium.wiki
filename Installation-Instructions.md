@@ -35,4 +35,6 @@
 
 2 - for future changes you should follow Dale Purrough's jit.openni github page at https://github.com/diablodale/jit.openni/wiki or his homepage at http://hidale.com/jit-openni/ 
 
-3 - from the OpenInstruments package you will only need two objects: o.f2i and o.listcomparison. 
+3 - from the OpenInstruments package you will only need two objects: "o.f2i" and "o.listcomparison".
+
+4 - to download SONORIUM latest version just go to the master branch, otherwise look for other branches for stable releases  
