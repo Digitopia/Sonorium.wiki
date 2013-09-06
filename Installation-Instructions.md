@@ -26,9 +26,13 @@
    
     4.2) install cv.jit v1.7.2
 
+    4.3) install OpenInstruments (https://github.com/p1nh0/OpenInstruments)
+
 
 **Notes**
  
 1 - these instruction apply only to OSX systems! 
 
 2 - for future changes you should follow Dale Purrough's jit.openni github page at https://github.com/diablodale/jit.openni/wiki or his homepage at http://hidale.com/jit-openni/ 
+
+3 - from the OpenInstruments package you will only need two objects: o.f2i and o.listcomparison. 
