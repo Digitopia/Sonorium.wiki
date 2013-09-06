@@ -18,9 +18,9 @@
    
 2 - Install MaxMSP 6.0.7 or higher. 
 
-3 - Download SONORIUM at https://github.com/Digitopia/Sonorium by clickin the button "Download Zip", and move the folder to any path in your computer. 
+3 - Download SONORIUM at https://github.com/Digitopia/Sonorium by clickin the button "Download Zip", and move the folder to ~/Applications/Max/packages/
 
-4 - Install all SONORIUM dependencies, by moving them to any path visible to MaxMSP (you can move them to your SONORIUM folder)
+4 - Install all SONORIUM dependencies, by moving them to any path visible to MaxMSP
    
     4.1) install jit.openni v0.8.8
    
