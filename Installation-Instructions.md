@@ -1,8 +1,8 @@
 1 — First, install in the given order the software needed for jit.openni.mxo (object that reads Kinect's data from MaxMSP):
  
-   1.1) install **libusb-1.0.9** package
+    1.1) install **libusb-1.0.9** package
 
-   1.2) install **OpenNI 1.5.4.0**
+    1.2) install **OpenNI 1.5.4.0**
 
       1.2.1) uncompress OpenNI
 
@@ -12,9 +12,9 @@
 
       1.2.4) then type "sudo ./install.sh", press enter and authenticate to install
 
-   1.3) install **PrimeSense NITE 1.5.2.21** just like you've installed OpenNI
+    1.3) install **PrimeSense NITE 1.5.2.21** just like you've installed OpenNI
 
-   1.4) install **PrimeSense Sensor KinectMod v0.9.3 (based on 5.1.2.1)**
+    1.4) install **PrimeSense Sensor KinectMod v0.9.3 (based on 5.1.2.1)**
    
 2 - Install MaxMSP 6.0.7 or higher. 
 
@@ -22,9 +22,9 @@
 
 4 - Install all SONORIUM dependencies, by moving them to any path visible to MaxMSP (you can move them to your SONORIUM folder)
    
-   4.1) install jit.openni v0.8.8
+    4.1) install jit.openni v0.8.8
    
-   4.2) install cv.jit v1.7.2
+    4.2) install cv.jit v1.7.2
 
 
 Notes: 
