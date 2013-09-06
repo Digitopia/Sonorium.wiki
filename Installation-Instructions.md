@@ -1,4 +1,5 @@
-1 — First, install in the given order the software needed for jit.openni.mxo (object that reads Kinect's data from MaxMSP): 
+1 — First, install in the given order the software needed for jit.openni.mxo (object that reads Kinect's data from MaxMSP):
+ 
    1.1) install **libusb-1.0.9** package
 
    1.2) install **OpenNI 1.5.4.0**
