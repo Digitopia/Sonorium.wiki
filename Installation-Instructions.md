@@ -18,7 +18,7 @@
    
 2 - Install MaxMSP 6.0.7 or higher. 
 
-3 - Download SONORIUM at https://github.com/Digitopia/Sonorium by clickin the button "Download Zip", and move the folder to ~/Applications/Max/packages/
+3 - Download SONORIUM at https://github.com/Digitopia/Sonorium by clickin the button "Download Zip", and move it to the "packages" folder inside MaxMSP
 
 4 - Install all SONORIUM dependencies, by moving them to any path visible to MaxMSP
    
