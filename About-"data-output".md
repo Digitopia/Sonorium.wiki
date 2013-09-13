@@ -1,0 +1,52 @@
+**_MAX OUTPUT_** 
+
+**format**  
+   List with four integer elements: x y z value. 
+
+**range** 
+   x_min = 0, x_max = grid_x_size -1;  
+   y_min = 0, y_max = grid_y_size -1;  
+   z_min = 0, z_max = grid_z_size -1;
+   value = 0/255.  
+ 
+**out trigger** 
+   When a change occurs in a given depth(z) slice matrix, a set of x-y-z-value lists is output serially. The number of messages in this set is equal to: grid_x_size * grid_y_size. (see the example above)
+   If two or more depth slices encompass changes at "the same time", the output will prioritise lower depth values (nearest to zero).
+
+**example**
+   Given the values: 
+     grid_x_size = 4;
+     grid_y_size = 3;
+     grid_z_size = 2. 
+   
+   And if a change occurred in the second depth slice(z=1) matrix, the output would be: 
+    _(x y z value)_
+     0 0 1 0      --> _x = 0, y = 0_
+     
+     1 0 1 0          _x = 1,_ 
+     
+     2 0 1 0          _x = 2,_ 
+     
+     3 0 1 0  _______ _x = 3,_ _________________________________________________________
+     
+     0 1 1 0      --> _x = 0, y = 1_
+     
+     1 1 1 0          .
+     
+     2 1 1 0          .
+     
+     3 1 1 0  ________._______________________________________________________________
+     
+     0 2 1 0      --> _x = 0, y = 0_
+     
+     1 2 1 0          .
+     
+     2 2 1 0          .
+     
+     3 2 1 0          .
+            
+
+**_MIDI OUTPUT_**
+
+**_OSC OUTPUT_**
+
