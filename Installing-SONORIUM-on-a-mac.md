@@ -1,6 +1,6 @@
-1 — First, install in the given order, the software needed for jit.openni.mxo (object that reads Kinect's data from MaxMSP):
+1 — First, **download** the software packages needed to run _jit.openni.maxpat_: [libusb-1.0.9](http://sourceforge.net/projects/libusb/files/libusb-1.0/libusb-1.0.9/libusb-1.0.9.tar.bz2/download), [OpenNI 1.5.4.0](http://s3.amazonaws.com/hidale/webcontent/openni/OpenNI-Bin-Dev-MacOSX-v1.5.4.0.tar.zip), [PrimeSense NITE 1.5.2.21](http://s3.amazonaws.com/hidale/webcontent/openni/NITE-Bin-MacOSX-v1.5.2.21.tar.zip) and [PrimeSense Sensor KinectMod v0.9.3 (based on 5.1.2.1)](http://s3.amazonaws.com/hidale/webcontent/openni/SensorKinect093-Bin-MacOSX-v5.1.2.1.tar.bz2_.zip). Then **install** them in the given order: 
  
-    1.1) install [libusb-1.0.9](http://sourceforge.net/projects/libusb/files/libusb-1.0/libusb-1.0.9/) package
+    1.1) install **libusb-1.0.9** package
 
     1.2) install **OpenNI 1.5.4.0**
 
