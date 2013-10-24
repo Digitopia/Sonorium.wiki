@@ -53,7 +53,7 @@
       
       6.2 - define _resolution_, _smooth interpolation_ and _output threshold_ 
 
-      7.1 - press _data output_ tab
+      (7.1) - press _data output_ tab
 
       (7.2) - set _MIDI output_ on
 
