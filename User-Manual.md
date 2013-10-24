@@ -10,7 +10,7 @@
 
       5 - you're ready to go
 
-## Configuring SONORIUM
+## Configuring SONORIUM to use in any other room
 
 (all steps inside parenthesis are optional)      
       
@@ -28,7 +28,10 @@
 
       2.2 - enable _auto-correct through FOV proportions_
 
-      2.3 - correct the capture area, by clicking _video_ mode and pointing the kinect to the furthest point. The capture area should be, mostly, a white square. Then you can click _pict._ mode to lock the current capture area before applying the area (hit _APPLY_), or you can simply click _APPLY_ to define the new capture area
+      2.3 - correct the capture area, by clicking _video_ mode and pointing the kinect to the furthest point.
+            The capture area should be, mostly, a white square. Then you can click _pict._ mode to lock the
+            current capture area before applying the area (hit _APPLY_), or you can simply click _APPLY_ to 
+            define the new capture area
 
       3.1 - press _capture area_ tab
 
