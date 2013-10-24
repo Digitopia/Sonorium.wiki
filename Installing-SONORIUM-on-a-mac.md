@@ -1,4 +1,4 @@
-1 — First, install in the given order the software needed for jit.openni.mxo (object that reads Kinect's data from MaxMSP):
+1 — First, install in the given order, the software needed for jit.openni.mxo (object that reads Kinect's data from MaxMSP):
  
     1.1) install **libusb-1.0.9** package
 
@@ -18,7 +18,7 @@
    
 2 - Install MaxMSP 6.0.7 or higher. 
 
-3 - Download SONORIUM at https://github.com/Digitopia/Sonorium by clickin the button "Download Zip", and move it to the "packages" folder inside MaxMSP
+3 - [Download Sonorium](https://github.com/Digitopia/Sonorium/releases/), and move it to the "packages" folder inside MaxMSP
 
 4 - Install all SONORIUM dependencies, by moving them to any path visible to MaxMSP
    
@@ -36,5 +36,3 @@
 2 - for future changes you should follow Dale Purrough's jit.openni github page at https://github.com/diablodale/jit.openni/wiki or his homepage at http://hidale.com/jit-openni/ 
 
 3 - from the OpenInstruments package you will only need two objects: "o.f2i" and "o.listcomparison".
-
-4 - to download SONORIUM latest version just go to the master branch, otherwise look for other branches for stable releases.
