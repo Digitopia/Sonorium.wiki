@@ -53,4 +53,4 @@
 **_OSC OUTPUT_**
 
 **_SAMPLER OUTPUT_** 
-![sampler output](https://github.com/Digitopia/Sonorium/blob/master/docs/sampler_output.png)
+![sampler output](https://www.dropbox.com/s/jl9voru58hq2bz0/sampler_output.png)
