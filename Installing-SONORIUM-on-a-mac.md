@@ -26,7 +26,7 @@
    
     4.2) install cv.jit v1.7.2
 
-    4.3) install OpenInstruments (https://github.com/p1nh0/OpenInstruments)
+    4.3) install TA-Library (https://github.com/p1nh0/TA-Library)
 
 
 **Notes**
@@ -35,4 +35,4 @@
 
 2 - for future changes you should follow Dale Purrough's jit.openni github page at https://github.com/diablodale/jit.openni/wiki or his homepage at http://hidale.com/jit-openni/ 
 
-3 - from the OpenInstruments package you will only need two objects: "o.f2i" and "o.listcomparison".
+3 - from the TA-Library package you will only need three objects: "ta.f2i", "ta.listcomparison" and "ta.symbolchange".
