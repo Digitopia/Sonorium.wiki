@@ -16,7 +16,7 @@
 
     1.4) install **PrimeSense Sensor KinectMod v0.9.3 (based on 5.1.2.1)**
    
-2 - Install MaxMSP 6.0.7 or higher. 
+2 - Install MaxMSP 6.0.7 to 6.1.2 (all other versions are incompatible) 
 
 3 - [Download Sonorium](https://github.com/Digitopia/Sonorium/releases/), and move it to the "packages" folder inside MaxMSP
 
