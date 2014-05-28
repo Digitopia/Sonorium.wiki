@@ -5,7 +5,7 @@ Sonorium presets are maintained in one folder. The folder name must be the same 
 Besides saving each output preset in one single preset file, sonorium also saves the 2D matrix (.jxf) used to calculate the virtual grid in a similar manner. 
 
 Matrix files and output preset files are appended with a numeration that corresponds to the sonorium preset.
-Example -  
+Example: /t   
 preset folder: "sonorium_presets"; 
 sonorium preset file: "sonorium_presets.json";
 output preset file: "01_sonorium_presets.json" (corresponding to sonorium preset slot number 1);
