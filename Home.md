@@ -1,1 +1,1 @@
-Welcome to the Sonorium wiki!
+Welcome to Sonorium wiki!
