@@ -1,5 +1,5 @@
-## Build Instruction    
-##(version >= beta-0.16 or v1.0)
+## Build Instructions    
+###(version >= beta-0.16 or v1.0)
 
 1. open ~/patchers/main/SONORIUM.maxpat preferably with MaxMSP 6.1.2 32-bit mode
 
