@@ -1,6 +1,6 @@
 ## Build Instruction (version >= beta-0.16 or v1.0)
 
-1 —  open ~/patchers/main/SONORIUM.maxpat preferably with MaxMSP 6.1.2 32-bit mode
+1. —  open ~/patchers/main/SONORIUM.maxpat preferably with MaxMSP 6.1.2 32-bit mode
 
 2. move the file /patchers/main/sonorium_presets.json to the garbage (so that Max doesn't include it automatically when building the application, since it will read from another preset file)
 
