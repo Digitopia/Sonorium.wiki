@@ -1,13 +1,19 @@
-1 - Open "SONORIUM.maxpat" with MaxMSP (6 or higher); 
+#########################################BUILD INSTRUCTIONS#########################################
 
-2 - In Max's menu, go to "File" and click "Build Collective / Application"; 
+1) open ~/patchers/main/SONORIUM.maxpat preferably with MaxMSP 6.1.2 32-bit mode
 
-3 - On the build window click the "Open Script..." button;
+2) move the file /patchers/main/sonorium_presets.json to the garbage (so that Max doesn't include it automatically when building the application, since it will read from another preset file)
 
-4 - Navigate to the "Sonorium" package, go to the "misc" folder and open the "build_script.txt" file;
+3) go to Max menu and click "File > Build Collective/Application"
 
-5 - Again on the build window, click the "Build" button;
+4) click the "open script" button and load ~/misc/build_script.txt and build the application into the ~/_final build_/ folder 
 
-6 - Select the "Application" file format and save the built application anywhere in your hard drive;
+5) double-click the application and press "Show Package Contents", then move the files inside ~/_final build_/_add to contents_/ into the application contents. You may then delete the folder ~/_final build_/_add to contents_/ 
 
-7 - Then copy the "jit.openni_config.xml", inside the "misc" folder, into the application's contents, by right-clicking the built app, then pressing "Show Package Contents" and pasting the XML file into the "Contents" folder.
+6) change the name of ~/final build/ to match sonorium's version (ex: Sonorium 1.0)
+
+7) move the application folder somewhere to the hard-drive (ex: into the applications folder)
+
+8) and finally edit preset files (.json) inside sonorium_presets folder, to match the file paths (audio and matrix files) in your hard-drive, and you're ready to run the app 
+
+ 
