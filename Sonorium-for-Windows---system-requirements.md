@@ -1,6 +1,6 @@
 "Sonorium for Windows" uses the "dp.kinect" external for MaxMSP.
 
-MaxMSP is only needed to compile the application and "dp.kinect" was tested against versions 6 and 7.
+MaxMSP is only needed to compile the application and "dp.kinect" was tested against versions 6 and 7 of MaxMSP.
 "dp.kinect" is based on the Windows' "Kinect SDK".
 (read more about "dp.kinect" at : https://hidale.com/shop/dp-kinect/)
 
