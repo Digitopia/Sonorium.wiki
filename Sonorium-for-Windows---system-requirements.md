@@ -8,7 +8,5 @@ Before running "Sonorium for Windows" the user must install the at least v1.5.2 
 
 See more information about the SDK here:
 http://www.microsoft.com/en-us/download/details.aspx?id=30455 (for Windows 7)
-
 and here:
-
 https://www.microsoft.com/en-us/download/details.aspx?id=44561 (for Windows 8 and 8.1)
